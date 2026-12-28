@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>404 · Lost in Space | Alperen Tekay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#020716;color:white;font-family:system-ui,sans-serif;text-align:center;min-height:100svh;display:grid;place-items:center;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(1px 1px at 21% 55%,#fff,transparent) 0 0/148px 129px,radial-gradient(1px 1px at 80% 88%,#77b9ff,transparent) 0 0/89px 99px,radial-gradient(ellipse at bottom,#0e3863,transparent 78%)}
+body:after{height:54vh;inset:86vh -40% auto;border-radius:50%;background:#03132e;box-shadow:inset 0 5px 28px #1871b6,0 -3px 10px #9fe7ff,0 -15px 65px #006dff}
+main{padding:40px 14px 14vh}img{width:150px;animation:orbit 9s ease-in-out infinite;transform:rotate(-15deg)}@keyframes orbit{50%{transform:translate(35px,-18px) rotate(15deg)}}
+h1{font-size:clamp(76px,14vw,154px);letter-spacing:-.06em;line-height:1;margin:16px 0 0}h2{margin:8px 0;color:#a5cfff;font-weight:500}
+p{margin:12px 0 36px;color:#bfcbe0}a{padding:12px 20px;color:white;text-decoration:none;background:#246fe4;border-radius:10px}a:hover{background:#1457ae}
+@media(prefers-reduced-motion:reduce){img{animation:none}}
+</style></head><body><main><img alt="" src="/assets/sat.svg"><h1>404</h1><h2>Lost in Space</h2><p>Bu sayfa yörüngeden çıktı.</p><a href="/">← Ana sayfaya dön</a></main>
+<script>
+const local=location.protocol==='file:';
+const en=!navigator.language.toLowerCase().startsWith('tr');
+const link=document.querySelector('a');
+if(local)document.querySelector('img').src='assets/sat.svg';
+if(en){
+ document.documentElement.lang='en';
+ document.querySelector('p').textContent='This page has drifted out of orbit.';
+ link.textContent='← Back to the portfolio';
+}
+link.href=(local?'./':'/')+(en?'en.html':'index.html');
+</script></body></html>

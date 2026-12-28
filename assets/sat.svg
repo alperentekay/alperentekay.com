@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="90" viewBox="0 0 160 90">
+ <defs>
+ <linearGradient id="silver" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#b2cdeb"/><stop offset="1" stop-color="#527092"/></linearGradient>
+ <linearGradient id="cell" x2=".3" y2="1"><stop stop-color="#4299ff"/><stop offset=".7" stop-color="#1c52b1"/><stop offset="1" stop-color="#223b86"/></linearGradient>
+ <g id="panel" stroke="#87bbff"><rect width="48" height="26" rx="1.5" fill="url(#cell)" stroke-width="2"/><path d="M8 0v26M16 0v26M24 0v26M32 0v26M40 0v26M0 13h48M0 6h48M0 20h48" stroke-width=".55"/></g>
+ </defs>
+ <path d="M20 49h120" stroke="#f9c678" stroke-width="5"/><use href="#panel" x="3" y="36"/><use href="#panel" x="109" y="36"/>
+ <rect x="62" y="29" width="36" height="39" rx="5" fill="url(#silver)" stroke="#182e4a" stroke-width="2"/>
+ <path d="M66 33h8v30h-8zM86 33h8v30h-8z" fill="#e6a447"/>
+ <circle cx="80" cy="50" r="14" fill="#13243f" stroke="#d4ecff" stroke-width="2"/><circle cx="80" cy="50" r="9" fill="url(#cell)"/><circle cx="83" cy="46" r="3" fill="white"/>
+ <path d="M80 30V7" stroke="#b2ccf3" stroke-width="3"/><path d="M63 13q17 27 34 0z" fill="url(#silver)"/><circle cx="80" cy="6" r="3" fill="#ffba51"/>
+ <path d="M74 68l-3 8h18l-3-8z" fill="#889cbb"/>
+</svg>

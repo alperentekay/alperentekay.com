@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+ <defs>
+  <radialGradient id="bg"><stop stop-color="#143767"/><stop offset="1" stop-color="#050d1c"/></radialGradient>
+  <radialGradient id="sea" cx=".77" cy=".25" r=".78"><stop stop-color="#418ad4"/><stop offset=".6" stop-color="#103966"/><stop offset="1" stop-color="#061328"/></radialGradient>
+  <pattern id="stars" width="55" height="61" patternUnits="userSpaceOnUse"><circle cx="8" cy="24" r=".7" fill="white"/><circle cx="32" cy="7" r=".7" fill="#7bb3ff"/></pattern>
+  <g id="sat"><circle r="5" fill="#fff"/><circle r="10" stroke="#89ceff" opacity=".7" fill="none"/></g>
+ </defs>
+ <rect width="640" height="360" fill="url(#bg)"/><rect width="640" height="360" fill="url(#stars)" opacity=".52"/>
+ <g transform="translate(320 180)" fill="none" stroke="#6fb6ff">
+  <circle r="79" fill="url(#sea)"/>
+  <g opacity=".5" transform="rotate(28)">
+   <ellipse rx="79" ry="24"/><ellipse rx="79" ry="54"/><ellipse rx="31" ry="79"/><ellipse rx="57" ry="79"/><path d="M0-79V79M-79 0H79"/>
+  </g>
+  <g transform="rotate(-23)"><ellipse rx="270" ry="71"/><use href="#sat" x="-270"/><use href="#sat" x="216" y="-42.6"/></g>
+  <g transform="rotate(26)"><ellipse rx="232" ry="77"/><use href="#sat" x="232"/><use href="#sat" x="-185.6" y="46.2"/></g>
+  <g transform="rotate(68)"><ellipse rx="170" ry="113"/><use href="#sat" x="-170"/><use href="#sat" x="136" y="-67.8"/></g>
+ </g>
+</svg>
